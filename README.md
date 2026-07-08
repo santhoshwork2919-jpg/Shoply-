@@ -1,43 +1,66 @@
-# 🛒 E-Commerce Website
+# 🛒 Shoply - Simple E-Commerce App
 
-A simple Full Stack E-Commerce website built using **React.js** and **Django REST Framework**.
+A simple e-commerce product listing app built with **React + Vite** and plain CSS.  
+Created as a portfolio project to practice core React concepts.
 
 ## Features
 
-- User Login & Registration
-- View Products
-- Product Details
-- Add to Cart
-- Remove from Cart
-- Responsive Design
+- Browse products by category
+- Add items to cart
+- Update quantity / remove items from cart
+- View live cart total
+- Fully component-based structure
 
 ## Tech Stack
 
-- React.js
-- JavaScript
-- Django
-- Django REST Framework
-- SQLite / MySQL
+- React
+- Vite
+- CSS (no framework/library used)
 
-## Run the Project
+## Project Structure
 
-### Frontend
-
-```bash
-npm install
-npm run dev
+```
+src/
+  components/    → UI components (Header, Cart, ProductCard, etc.)
+  data/          → Product data
+  App.jsx        → Main app logic
+  main.jsx       → Entry point
 ```
 
-### Backend
+## Getting Started
 
-```bash
-pip install -r requirements.txt
-python manage.py migrate
-python manage.py runserver
-```
+1. Clone the repo
+   ```
+   git clone https://github.com/your-username/shoply.git
+   cd shoply
+   ```
 
-## Author
+2. Install dependencies
+   ```
+   npm install
+   ```
 
-**Santhosh Kumar R**
+3. Run the app
+   ```
+   npm run dev
+   ```
 
-GitHub: https://github.com/santhoshwork2919-jpg
+4. Open the URL shown in the terminal (usually `http://localhost:5173`)
+
+## What I Learned
+
+- Managing state with `useState`
+- Passing data between components using props
+- Splitting UI into reusable components
+- Handling arrays with `map`, `filter`, and `reduce`
+
+## Future Improvements
+
+- Product search
+- Persist cart using localStorage
+- Connect to a real product API
+- Checkout page
+
+## License
+
+This project is open source and free to use.
